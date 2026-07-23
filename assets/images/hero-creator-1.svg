@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 560" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="360" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1a8fd4"/><stop offset="1" stop-color="#003d7a"/>
+    </linearGradient>
+    <linearGradient id="skin1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4c9a8"/><stop offset="1" stop-color="#d4956d"/></linearGradient>
+  </defs>
+  <rect width="360" height="560" rx="28" fill="url(#bg1)"/>
+  <circle cx="300" cy="80" r="120" fill="#00AEEF" opacity=".25"/>
+  <ellipse cx="180" cy="520" rx="200" ry="80" fill="#000" opacity=".2"/>
+  <circle cx="180" cy="170" r="52" fill="url(#skin1)"/>
+  <path d="M95 360c8-70 55-105 85-105s77 35 85 105" fill="#2d3748"/>
+  <rect x="130" y="250" width="100" height="90" rx="16" fill="#fff" opacity=".15"/>
+  <circle cx="180" cy="295" r="22" fill="#00AEEF" opacity=".6"/>
+  <rect x="24" y="24" width="72" height="28" rx="14" fill="rgba(0,0,0,.35)"/>
+  <circle cx="40" cy="38" r="6" fill="#ff5f6d"/><circle cx="56" cy="38" r="6" fill="#fff" opacity=".8"/>
+  <text x="72" y="43" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">LIVE</text>
+</svg>

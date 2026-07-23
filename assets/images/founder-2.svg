@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <defs>
+    <linearGradient id="fbg2" x1="400" y1="0" x2="0" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b1f35"/><stop offset="1" stop-color="#00AEEF"/>
+    </linearGradient>
+    <linearGradient id="fskin2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d4a574"/><stop offset="1" stop-color="#8d5524"/></linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#fbg2)"/>
+  <circle cx="80" cy="120" r="100" fill="#0054A6" opacity=".3"/>
+  <ellipse cx="200" cy="490" rx="200" ry="50" fill="#000" opacity=".2"/>
+  <circle cx="200" cy="170" r="70" fill="url(#fskin2)"/>
+  <path d="M100 480c12-115 65-165 100-165s88 50 100 165" fill="#0f2744"/>
+  <path d="M140 120 Q200 95 260 120 L255 145 Q200 125 145 145Z" fill="#1a1a1a"/>
+  <circle cx="172" cy="168" r="5" fill="#1a0f08"/><circle cx="228" cy="168" r="5" fill="#1a0f08"/>
+  <path d="M188 205 Q200 218 212 205" stroke="#6b4423" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+</svg>

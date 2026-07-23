@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 560" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="360" y1="0" x2="0" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff6b9d"/><stop offset=".5" stop-color="#c44dff"/><stop offset="1" stop-color="#0054A6"/>
+    </linearGradient>
+    <linearGradient id="skin2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8b896"/><stop offset="1" stop-color="#b87d55"/></linearGradient>
+  </defs>
+  <rect width="360" height="560" rx="28" fill="url(#bg2)"/>
+  <circle cx="60" cy="120" r="90" fill="#fff" opacity=".12"/>
+  <circle cx="180" cy="155" r="48" fill="url(#skin2)"/>
+  <path d="M110 340c5-55 45-88 70-88s65 33 70 88" fill="#1a202c"/>
+  <rect x="60" y="220" width="240" height="140" rx="20" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.25)" stroke-width="2"/>
+  <path d="M90 290h180M90 320h120" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+  <rect x="24" y="480" width="120" height="36" rx="18" fill="rgba(0,0,0,.4)"/>
+  <text x="44" y="504" fill="#fff" font-family="Arial,sans-serif" font-size="14" font-weight="700">#UGC</text>
+</svg>

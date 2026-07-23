@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" fill="none">
+  <defs>
+    <linearGradient id="tv1" x1="0" y1="0" x2="700" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1a365d"/><stop offset="1" stop-color="#00AEEF"/>
+    </linearGradient>
+  </defs>
+  <rect width="700" height="500" fill="url(#tv1)"/>
+  <circle cx="350" cy="180" r="70" fill="#e8c4a8"/>
+  <path d="M260 400c20-100 60-140 90-140s70 40 90 140" fill="#0f2744"/>
+  <circle cx="350" cy="280" r="50" fill="rgba(255,255,255,.15)"/>
+  <circle cx="350" cy="280" r="35" fill="#00AEEF"/><path d="M338 268l20 12-20 12V268z" fill="#fff"/>
+  <text x="350" y="450" text-anchor="middle" fill="rgba(255,255,255,.8)" font-family="Arial,sans-serif" font-size="18" font-weight="600">Client Testimonial</text>
+</svg>

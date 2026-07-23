@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-label="Brandiv Technologies">
+  <defs>
+    <linearGradient id="brandivCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#33D1FF"/>
+      <stop offset="100%" stop-color="#00AEEF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- stylized b mark -->
+  <g transform="translate(8,8)">
+    <path fill="url(#brandivCyan)" d="M28 4C12 4 0 16 0 34v66c0 5 4 8 9 8h24c28 0 50-22 50-50S61 4 33 4H28zm5 78H22V34c0-11 9-20 20-20h6c17 0 30 14 30 31S65 82 48 82H33z"/>
+    <path fill="#0B0D10" d="M38 36c10 0 18 8 18 18s-8 18-18 18c-4 0-8-1-11-4 2 12 12 20 23 20 14 0 26-12 26-26S56 36 42 36c-1 0-3 0-4 0z" opacity=".12"/>
+    <circle cx="40" cy="48" r="4.2" fill="#0054A6"/>
+    <circle cx="54" cy="44" r="3.2" fill="#0054A6"/>
+    <circle cx="58" cy="58" r="3.6" fill="#0054A6"/>
+    <circle cx="46" cy="62" r="2.8" fill="#0054A6"/>
+    <circle cx="34" cy="56" r="2.4" fill="#0054A6"/>
+    <path d="M40 48l14-4M40 48l18 10M40 48l6 14M54 44l4 14M46 62l12-4" stroke="#0054A6" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- BRANDIV wordmark -->
+  <text x="130" y="58" font-family="Montserrat, Arial Black, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.2">
+    <tspan fill="#12151a">BRAN</tspan><tspan fill="#00AEEF">DIV</tspan>
+  </text>
+
+  <!-- TECHNOLOGIES -->
+  <line x1="132" y1="72" x2="168" y2="72" stroke="#12151a" stroke-width="1.5"/>
+  <text x="176" y="78" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="600" fill="#12151a" letter-spacing="3.5">TECHNOLOGIES</text>
+  <line x1="338" y1="72" x2="374" y2="72" stroke="#12151a" stroke-width="1.5"/>
+</svg>

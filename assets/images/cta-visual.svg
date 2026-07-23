@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" fill="none">
+  <defs>
+    <linearGradient id="ctabg" x1="0" y1="0" x2="600" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00AEEF"/><stop offset=".6" stop-color="#0054A6"/><stop offset="1" stop-color="#0f2744"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="700" fill="url(#ctabg)"/>
+  <circle cx="300" cy="280" r="120" fill="rgba(255,255,255,.1)"/>
+  <circle cx="300" cy="250" r="70" fill="#f4c9a8"/>
+  <path d="M200 520c25-130 70-180 100-180s75 50 100 180" fill="rgba(0,0,0,.3)"/>
+  <rect x="80" y="380" width="440" height="80" rx="16" fill="rgba(255,255,255,.15)"/>
+  <text x="300" y="430" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="800">Build Your Creator Program</text>
+  <rect x="150" y="560" width="300" height="56" rx="28" fill="#fff"/>
+  <text x="300" y="595" text-anchor="middle" fill="#0054A6" font-family="Arial,sans-serif" font-size="18" font-weight="800">Book Free Strategy Call</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 560" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="360" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fbbf24"/><stop offset=".4" stop-color="#f97316"/><stop offset="1" stop-color="#7c2d12"/>
+    </linearGradient>
+    <linearGradient id="skin4" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5d0b5"/><stop offset="1" stop-color="#c9956e"/></linearGradient>
+  </defs>
+  <rect width="360" height="560" rx="28" fill="url(#bg4)"/>
+  <circle cx="280" cy="400" r="140" fill="#fff" opacity=".1"/>
+  <circle cx="180" cy="175" r="50" fill="url(#skin4)"/>
+  <path d="M105 355c6-65 50-98 75-98s69 33 75 98" fill="#292524"/>
+  <rect x="100" y="240" width="160" height="100" rx="12" fill="rgba(0,0,0,.2)"/>
+  <circle cx="180" cy="290" r="28" fill="rgba(255,255,255,.9)"/>
+  <path d="M170 280l16 10-16 10V280z" fill="#0054A6"/>
+  <rect x="24" y="490" width="140" height="36" rx="18" fill="rgba(0,0,0,.35)"/>
+  <text x="38" y="514" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">Unboxing</text>
+</svg>

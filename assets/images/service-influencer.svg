@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <linearGradient id="infb" x1="900" y1="0" x2="0" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1"/><stop offset=".5" stop-color="#00AEEF"/><stop offset="1" stop-color="#0054A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#infb)"/>
+  <circle cx="450" cy="250" r="100" fill="rgba(255,255,255,.12)"/>
+  <circle cx="450" cy="230" r="55" fill="#f4c9a8"/>
+  <path d="M370 380c15-70 50-100 80-100s65 30 80 100" fill="#1e293b"/>
+  <circle cx="280" cy="200" r="35" fill="rgba(255,255,255,.15)"/><circle cx="620" cy="180" r="30" fill="rgba(255,255,255,.12)"/><circle cx="650" cy="320" r="28" fill="rgba(255,255,255,.1)"/>
+  <path d="M320 200l100 30M580 180l-90 50M620 320l-120-40" stroke="#fff" stroke-width="2" opacity=".4"/>
+  <rect x="200" y="420" width="500" height="60" rx="30" fill="rgba(0,0,0,.25)"/>
+  <text x="450" y="458" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="800">Influencer Network & Campaign Management</text>
+</svg>

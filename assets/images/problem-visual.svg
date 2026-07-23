@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="pvbg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eef7fc"/><stop offset="1" stop-color="#d4ecfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#pvbg)"/>
+  <rect x="40" y="60" width="720" height="480" rx="24" fill="#fff" stroke="#d4e8f5" stroke-width="2"/>
+  <rect x="70" y="90" width="200" height="140" rx="16" fill="#ffe4e4" stroke="#ffb4b4" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="300" y="90" width="200" height="140" rx="16" fill="#fff3cd" stroke="#ffc107" stroke-width="2" stroke-dasharray="8 6"/>
+  <rect x="530" y="90" width="200" height="140" rx="16" fill="#d4edda" stroke="#28a745" stroke-width="2"/>
+  <text x="170" y="170" text-anchor="middle" fill="#c0392b" font-family="Arial,sans-serif" font-size="16" font-weight="700">DMs</text>
+  <text x="400" y="170" text-anchor="middle" fill="#856404" font-family="Arial,sans-serif" font-size="16" font-weight="700">Briefs</text>
+  <text x="630" y="170" text-anchor="middle" fill="#155724" font-family="Arial,sans-serif" font-size="16" font-weight="700">Done</text>
+  <path d="M270 160h20M500 160h20" stroke="#5c6672" stroke-width="3" marker-end="url(#arrow)"/>
+  <circle cx="150" cy="320" r="40" fill="#00AEEF" opacity=".2"/><circle cx="150" cy="320" r="28" fill="#00AEEF"/>
+  <circle cx="400" cy="320" r="40" fill="#0054A6" opacity=".2"/><circle cx="400" cy="320" r="28" fill="#0054A6"/>
+  <circle cx="650" cy="320" r="40" fill="#00AEEF" opacity=".2"/><circle cx="650" cy="320" r="28" fill="#00AEEF"/>
+  <path d="M190 320h180M470 320h160" stroke="#0054A6" stroke-width="2" stroke-dasharray="6 8"/>
+  <text x="400" y="420" text-anchor="middle" fill="#0054A6" font-family="Arial,sans-serif" font-size="22" font-weight="800">No system. Just chaos.</text>
+  <rect x="120" y="460" width="560" height="50" rx="25" fill="rgba(0,84,166,.08)"/>
+  <text x="400" y="492" text-anchor="middle" fill="#5c6672" font-family="Arial,sans-serif" font-size="15">Scattered spreadsheets � Missed deadlines � Ghosted creators</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs>
+    <linearGradient id="ugcbg" x1="0" y1="0" x2="900" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f2744"/><stop offset="1" stop-color="#0054A6"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#ugcbg)"/>
+  <rect x="60" y="80" width="220" height="380" rx="20" fill="#00AEEF" opacity=".25"/>
+  <rect x="340" y="60" width="220" height="420" rx="20" fill="#fff" opacity=".12"/>
+  <rect x="620" y="100" width="220" height="360" rx="20" fill="#00AEEF" opacity=".2"/>
+  <circle cx="170" cy="200" r="40" fill="#f4c9a8"/><circle cx="450" cy="180" r="45" fill="#d4a574"/><circle cx="730" cy="210" r="38" fill="#c68642"/>
+  <rect x="100" y="280" width="140" height="100" rx="12" fill="rgba(255,255,255,.15)"/>
+  <rect x="380" y="260" width="140" height="120" rx="12" fill="rgba(255,255,255,.2)"/>
+  <rect x="660" y="290" width="140" height="90" rx="12" fill="rgba(255,255,255,.15)"/>
+  <circle cx="450" cy="320" r="30" fill="#00AEEF"/><path d="M440 310l14 10-14 10V310z" fill="#fff"/>
+  <text x="450" y="480" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="28" font-weight="800">UGC Content Pipeline</text>
+  <text x="450" y="520" text-anchor="middle" fill="rgba(255,255,255,.7)" font-family="Arial,sans-serif" font-size="16">Fresh ad-ready creatives every month</text>
+</svg>

@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+.idea/
+.vscode/
+*.code-workspace
+
+# Node / build caches (if added later)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.dist/
+dist/
+
+# Env / secrets
+.env
+.env.*
+*.pem
+
+# WordPress / local noise
+*.log
+.sass-cache/
